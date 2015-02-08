@@ -1,0 +1,3 @@
+Alright! Welcome to Project Ivy.
+
+Want to jump right into creating plugins? Check out the sample plugin...
